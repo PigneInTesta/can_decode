@@ -100,4 +100,4 @@ Each signal has these fields:
 Classic CAN and CAN FD (`id##flags data`), with 11-bit and 29-bit IDs. Remote frames are skipped, and so are IDs that aren't in the config.
 
 ## TO DO:
-[ ] Add support to DBC file as config file
+- [ ] Add support to DBC file as config file
